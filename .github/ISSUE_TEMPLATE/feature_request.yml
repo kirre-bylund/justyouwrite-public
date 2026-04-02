@@ -1,0 +1,58 @@
+name: Feature Request
+description: Propose a new feature or improvement
+labels: ['enhancement', 'needs-triage']
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Before opening a feature request**, consider starting a [Discussion](https://github.com/kirre-bylund/justyouwrite-public/discussions/new?category=ideas) to validate and shape the idea first. Feature requests here are for well-scoped proposals ready to be prioritised.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Product Area
+      description: Which part of the product does this relate to?
+      options:
+        - Daily Writing Challenges
+        - AI-Assisted Long-Form Writing
+        - AI Integration / BYOK
+        - Knowledge Base (characters, locations, etc.)
+        - Story Design Tools
+        - Editorial Review
+        - User Accounts / Auth
+        - Onboarding
+        - General / Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Motivation
+      description: What problem does this solve? Describe the user need or pain point this addresses.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: Describe what you'd like to see. Be as specific as possible about the desired behaviour.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: What other approaches did you consider? Why is this the preferred option?
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional Context
+      description: Mockups, examples from other products, related issues, or any other relevant information.
+    validations:
+      required: false

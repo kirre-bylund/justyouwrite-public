@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a Question
+    url: https://github.com/kirre-bylund/justyouwrite-public/discussions/new?category=q-a
+    about: Use GitHub Discussions for general questions - not issues.
+  - name: Share a Product Idea
+    url: https://github.com/kirre-bylund/justyouwrite-public/discussions/new?category=ideas
+    about: Have a feature idea? Start a discussion first to validate it before opening a formal feature request.

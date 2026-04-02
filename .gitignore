@@ -1,0 +1,9 @@
+# Git overrides
+.DS_Store
+
+# IDE
+.vscode/
+
+# Ignore everything else if needed (though it's a documentation repo)
+node_modules/
+.env*
